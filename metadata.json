@@ -1,0 +1,7 @@
+{
+  "name": "Raja Chaabani - The Literary Sanctuary 2026",
+  "description": "A sophisticated digital library and research hub for Tunisian author Raja Chaabani, featuring 3D interactive books, AI-powered deep analysis, and multi-lingual narration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

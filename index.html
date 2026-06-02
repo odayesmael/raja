@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raja Chaabani | الملاذ الفكري 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              amber: {
+                50: '#fffbeb',
+                100: '#fef3c7',
+                200: '#fde68a',
+                300: '#fcd34d',
+                400: '#fbbf24',
+                500: '#f59e0b',
+                600: '#d97706',
+                700: '#b45309',
+                800: '#92400e',
+                900: '#78350f',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&family=Outfit:wght@100;400;900&family=Reem+Kufi:wght@400;500;600;700&family=Reem+Kufi+Fun:wght@400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --accent-gold: #D4AF37;
+            --deep-obsidian: #080808;
+            --paper-silk: #fdfbf7;
+            --text-silver: #E5E5E5;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+            color: #0f172a; /* slate-900 */
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        html.dark body {
+            background-color: var(--deep-obsidian);
+            color: var(--text-silver);
+        }
+        .serif-font {
+            font-family: 'Cairo', sans-serif;
+        }
+        .kufi-font {
+            font-family: 'Reem Kufi', 'Cairo', sans-serif;
+        }
+        .amiri-font {
+            font-family: 'Amiri', serif;
+        }
+        .outfit-font {
+            font-family: 'Outfit', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(40px);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        html.dark .glass-panel {
+            background: rgba(255, 255, 255, 0.015);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .text-luxury {
+            background: linear-gradient(to bottom, #000000 0%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        html.dark .text-luxury {
+            background: linear-gradient(to bottom, #FFFFFF 0%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-glow {
+            text-shadow: 0 0 20px rgba(217, 119, 6, 0.3);
+        }
+        html.dark .gold-glow {
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+        /* Page flip physics */
+        .perspective-3000 { perspective: 3000px; }
+        .preserve-3d { transform-style: preserve-3d; }
+        
+        .image-overlay {
+            background: linear-gradient(to right, #f8fafc 0%, transparent 50%, #f8fafc 100%);
+        }
+        html.dark .image-overlay {
+            background: linear-gradient(to right, var(--deep-obsidian) 0%, transparent 50%, var(--deep-obsidian) 100%);
+        }
+        
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #d97706; border-radius: 10px; }
+        
+        html.dark ::-webkit-scrollbar-track { background: #050505; }
+        html.dark ::-webkit-scrollbar-thumb { background: #D4AF37; }
+
+        @keyframes subtle-zoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+        .animate-subtle-zoom { animation: subtle-zoom 20s ease-in-out infinite alternate; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "motion/react": "https://esm.sh/motion@12.4.7/react"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
